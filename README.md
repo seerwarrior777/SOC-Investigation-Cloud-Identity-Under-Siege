@@ -1,5 +1,4 @@
 # SOC-Investigation-Cloud-Identity-Under-Siege
-# SOC Investigation: Cloud Identity Under Siege
 
 **Track:** SOC Analyst Foundations  
 **Operation:** 6 of 10  
